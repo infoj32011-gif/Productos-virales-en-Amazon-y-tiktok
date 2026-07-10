@@ -1,3 +1,9 @@
+const AMAZON_AFFILIATE_TAG = "ivonafiliados-21";
+
+function amazonLink(asin) {
+  return `https://www.amazon.com/dp/${asin}?tag=${AMAZON_AFFILIATE_TAG}`;
+}
+
 const products = [
   {
     name: "Organizador de cables magnético",
@@ -13,7 +19,7 @@ const products = [
     source: "amazon",
     price: "$18.50",
     votes: "#1 en Iluminación",
-    link: "#",
+    link: amazonLink("B0EXAMPLE1"),
   },
   {
     name: "Botella de agua con recordatorio de tiempo",
@@ -29,7 +35,7 @@ const products = [
     source: "amazon",
     price: "$22.00",
     votes: "#3 en Belleza",
-    link: "#",
+    link: amazonLink("B0EXAMPLE2"),
   },
   {
     name: "Soporte giratorio para celular",
@@ -45,7 +51,7 @@ const products = [
     source: "amazon",
     price: "$25.99",
     votes: "#2 en Auto",
-    link: "#",
+    link: amazonLink("B0EXAMPLE3"),
   },
   {
     name: "Cinta LED para escritorio gamer",
@@ -61,7 +67,7 @@ const products = [
     source: "amazon",
     price: "$16.75",
     votes: "#1 en Hogar",
-    link: "#",
+    link: amazonLink("B0EXAMPLE4"),
   },
 ];
 
