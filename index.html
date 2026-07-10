@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productos Virales en Amazon y TikTok</title>
+  <meta name="description" content="Descubre los productos más virales y en tendencia de Amazon y TikTok, actualizados constantemente." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">🔥 Virales<span>Shop</span></a>
+      <nav class="nav">
+        <a href="#productos">Productos</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#newsletter">Newsletter</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>Los productos más virales de <span class="highlight">Amazon</span> y <span class="highlight">TikTok</span></h1>
+      <p>Encuentra lo que está en tendencia antes que nadie. Seleccionamos y actualizamos cada semana los productos que están arrasando en redes sociales.</p>
+      <a href="#productos" class="btn btn-primary">Ver productos virales</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="productos" class="products-section">
+      <div class="section-heading">
+        <h2>Tendencias de esta semana</h2>
+        <div class="filters" role="group" aria-label="Filtrar productos por fuente">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="amazon">Amazon</button>
+          <button class="filter-btn" data-filter="tiktok">TikTok</button>
+        </div>
+      </div>
+
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+
+    <section id="como-funciona" class="how-it-works">
+      <h2>¿Cómo elegimos los productos?</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-icon">📈</div>
+          <h3>Rastreamos tendencias</h3>
+          <p>Monitoreamos hashtags virales y los más vendidos de Amazon a diario.</p>
+        </div>
+        <div class="step">
+          <div class="step-icon">✅</div>
+          <h3>Verificamos calidad</h3>
+          <p>Solo mostramos productos con buenas reseñas y alta demanda real.</p>
+        </div>
+        <div class="step">
+          <div class="step-icon">🛒</div>
+          <h3>Compra fácil</h3>
+          <p>Te llevamos directo al enlace del producto para que compres sin complicaciones.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="newsletter" class="newsletter">
+      <h2>No te pierdas la próxima tendencia</h2>
+      <p>Suscríbete y recibe los productos virales directamente en tu correo.</p>
+      <form class="newsletter-form" id="newsletter-form">
+        <input type="email" placeholder="Tu correo electrónico" required aria-label="Correo electrónico" />
+        <button type="submit" class="btn btn-primary">Suscribirme</button>
+      </form>
+      <p class="newsletter-msg" id="newsletter-msg" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 ViralesShop. Enseña productos virales y en tendencia.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
